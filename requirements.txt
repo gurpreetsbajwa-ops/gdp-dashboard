@@ -1,2 +1,5 @@
 streamlit
 pandas
+matplotlib
+statsmodels
+scikit-learn
